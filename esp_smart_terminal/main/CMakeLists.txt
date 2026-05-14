@@ -1,0 +1,10 @@
+idf_component_register(
+    SRCS 
+        "app_main.cpp"
+    PRIV_REQUIRES 
+        mqtt 
+        nvs_flash 
+        NetworkService
+        HardwareService
+    INCLUDE_DIRS
+         ".")

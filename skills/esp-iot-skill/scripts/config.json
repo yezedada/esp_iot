@@ -1,0 +1,8 @@
+{
+  "mqtt_broker": "填你的MQTT服务器IP",
+  "mqtt_port": 1883,
+  "mqtt_username": "esp_user",
+  "mqtt_password": "esp",
+  "command_topic": "mcp/cmd/esp32_s3_terminal",
+  "data_topic": "mcp/data/esp32_s3_terminal"
+}
