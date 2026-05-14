@@ -7,6 +7,7 @@
 esp_iot 是一个由大语言模型（LLM）驱动的嵌入式物联网项目。大语言模型通过 MCP（模型上下文协议）调用 Python Skill，Skill 再通过 MQTT 5.0 与 ESP32-S3 通信，从而实现对硬件外设的远程控制。同时支持通过钉钉机器人推送执行状态和告警通知。
 
 ---
+github链接 ：https://github.com/yezedada/esp_iot
 
 # 示例
 
